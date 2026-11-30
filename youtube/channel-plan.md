@@ -11,18 +11,20 @@ the next, and wide enough to never run out of topics.
 - Odd Signal
 - Fact Engine
 
-## Weekly rhythm (sized for 1–2 hours of your time)
+## Weekly rhythm (sized for 1–2 hours of your time a day)
 
 | | What | Your time | Claude's part |
 |---|---|---|---|
-| Every 2 weeks | 1 long video, 5–7 min | ~60 min (voice + edit + upload) | research, script, title, thumbnail brief, description, chapters |
-| Every week | 3 Shorts, 30–50 s | ~10 min each | cut from the long script; new hook for each |
+| Every week | 1 long video, 6–10 min | ~2.5 hours (voice + edit + upload) | research, script, title, thumbnail brief, description, chapters |
+| Every day | 1 Short, 30–50 s | ~20–30 min | 3 from the long script, 4 standalone facts, each with its own hook |
+| Weekly | Review | ~20 min | read your Studio analytics export and decide what to change |
 
-That works out to about 1.5 hours a week. If a week goes wrong, drop the long video first and keep
-the Shorts, because Shorts keep the channel alive.
+That's about 7–9 hours a week. If a day goes wrong, skip that day's Short, but never skip the long
+video two weeks in a row. Shorts bring in new viewers; long videos are where watch hours (and
+money) come from.
 
-Post Shorts on Mon / Wed / Fri and long videos on Saturday. Once you have two months of analytics,
-switch to the days YouTube Studio says your viewers are online.
+Post the long video on Saturday and one Short every day. Once you have two months of analytics,
+switch to the times YouTube Studio says your viewers are online.
 
 ## The pipeline for each video
 1. **Claude:** script with `[ON SCREEN]` notes, plus title, thumbnail text, description and tags.
